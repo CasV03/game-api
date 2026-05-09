@@ -1,0 +1,117 @@
+{
+  "games": [
+    {
+      "id": 1,
+      "name": "Grand Theft Auto V",
+      "releaseYear": 2013,
+      "developerId": 1
+    },
+    {
+      "id": 2,
+      "name": "Counter-Strike: Global Offensive",
+      "releaseYear": 2012,
+      "developerId": 2
+    },
+    {
+      "id": 3,
+      "name": "Minecraft",
+      "releaseYear": 2011,
+      "developerId": 3
+    },
+    {
+      "id": 4,
+      "name": "Call of Duty: Warzone",
+      "releaseYear": 2020,
+      "developerId": 4
+    },
+    {
+      "id": 5,
+      "name": "Apex Legends",
+      "releaseYear": 2019,
+      "developerId": 5
+    },
+    {
+      "id": 6,
+      "name": "Rocket League",
+      "releaseYear": 2015,
+      "developerId": 6
+    },
+    {
+      "id": 7,
+      "name": "Assassin's Creed IV: Black Flag",
+      "releaseYear": 2013,
+      "developerId": 7
+    },
+    {
+      "id": 8,
+      "name": "Fortnite",
+      "releaseYear": 2017,
+      "developerId": 8
+    },
+    {
+      "id": 9,
+      "name": "Pixel Gun 3D",
+      "releaseYear": 2013,
+      "developerId": 9
+    },
+    {
+      "id": 10,
+      "name": "Roblox",
+      "releaseYear": 2006,
+      "developerId": 10
+    }
+  ],
+
+  "developers": [
+    {
+      "id": 1,
+      "name": "Rockstar Games",
+      "country": "United States"
+    },
+    {
+      "id": 2,
+      "name": "Valve",
+      "country": "United States"
+    },
+    {
+      "id": 3,
+      "name": "Mojang",
+      "country": "Sweden"
+    },
+    {
+      "id": 4,
+      "name": "Activision",
+      "country": "United States"
+    },
+    {
+      "id": 5,
+      "name": "Respawn Entertainment",
+      "country": "United States"
+    },
+    {
+      "id": 6,
+      "name": "Psyonix",
+      "country": "United States"
+    },
+    {
+      "id": 7,
+      "name": "Ubisoft",
+      "country": "France"
+    },
+    {
+      "id": 8,
+      "name": "Epic Games",
+      "country": "United States"
+    },
+    {
+      "id": 9,
+      "name": "Cubic Games",
+      "country": "Cyprus"
+    },
+    {
+      "id": 10,
+      "name": "Roblox Corporation",
+      "country": "United States"
+    }
+  ]
+}
